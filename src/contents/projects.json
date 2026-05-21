@@ -1,0 +1,12 @@
+[
+    {
+        "title_en": "RakuChat LINE Translator",
+        "title_jp": "RakuChat LINE Translator",
+        "path": "",
+        "description_en": "RakuChat LINE Translator uses context-aware AI to translate your LINE conversations into natural language as-is. It supports gendered expressions, casual or formal tones, and voice messages so every exchange feels effortless for any recipient.",
+        "description_jp": "文脈を理解するAIがLINEでの会話をそのまま自然な言葉に翻訳します。男女表現、カジュアル／フォーマル、音声にも対応し、どんな相手にも違和感のないコミュニケーションを実現します。",
+        "url": "https://line-translator-web.raku.chat",
+        "image_pc": "rakuchat_line_translator",
+        "image_mobile": "rakuchat_line_translator"
+    }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "title": "State",
+    "path": "articles/articles/react/state",
+    "description": "useState is a hook that lets we add a local state to our component. Where is state data? It is stored in the component's props. Which means we can not refer state from other components. But we can call the function (Ex. Example()) to use the state."
+  },
+  {
+    "title": "Effect",
+    "path": "articles/articles/react/effect",
+    "description": "We can perform data fetching, subscripting, and manually changing DOM from React components. In React, we call these operation 'side-effects' or 'effects' in short. And we have to use useEffect to perform these side-effects."
+  },
+  {
+    "title": "Context",
+    "path": "articles/articles/react/context",
+    "description": "Context in React.js provides a way to pass data through the components without props. We can avoid to pass props again and again. (Parent to child via props)"
+  }
+]

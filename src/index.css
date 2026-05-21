@@ -1,0 +1,96 @@
+html {
+  overflow-y: scroll;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.App {
+  text-align: center;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Light mode (default) - Keeping for now but focusing on dark/chic look requested */
+body:not(.dark-mode) .App {
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+}
+
+/* Dark mode - Deep professional blue */
+body.dark-mode .App {
+  background: linear-gradient(135deg, #020617 0%, #0f172a 50%, #1e293b 100%);
+}
+
+body.dark-mode .App::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle at 15% 50%, rgba(56, 189, 248, 0.03) 0%, transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(14, 165, 233, 0.03) 0%, transparent 25%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.container {
+  display: flex;
+  max-width: 100%;
+  flex-direction: column;
+  position: relative;
+  z-index: 1;
+}
+
+.cardArea {
+  max-width: 350px;
+  margin: 30px;
+}
+
+/* Resize the image */
+.content img{
+  width: 100%;
+  border-radius: 8px;
+}
+
+.contentsArea {
+  text-align: left;
+  flex: 1;
+  margin: 20px;
+  /* Transparent box as requested */
+  background: transparent;
+  backdrop-filter: none;
+  border-radius: 0;
+  box-shadow: none;
+  border: none;
+}
+
+/* Light mode contentsArea - Transparent */
+body:not(.dark-mode) .contentsArea {
+  background: transparent;
+  border: none;
+}
+
+/* Dark mode contentsArea - Transparent */
+body.dark-mode .contentsArea {
+  background: transparent;
+  border: none;
+}
+
+/* Adjust content area margin when no sidebar is present (desktop) */
+@media (min-width: 769px) {
+  .contentsArea {
+    margin-left: 20px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    flex-direction: row;
+  }
+}
